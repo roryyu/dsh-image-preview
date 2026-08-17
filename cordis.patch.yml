@@ -1,0 +1,4 @@
+# Mount the host and Web client halves of the image preview plugin.
+- insert:
+    - id: image-preview
+      name: dsh-image-preview
