@@ -31,22 +31,22 @@ shows the image attachments inside it.
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org/) 22.19.x or 24+.
+- [Node.js](https://nodejs.org/) 20 or later (LTS recommended).
 - [Git](https://git-scm.com/) and pnpm (`dsh plugin` invokes pnpm inside the profile directory).
 
-### Option 1: from GitHub (once published)
+### Option 1: from GitHub
 
-```powershell
-npx --yes -p @deepseek-ai/dsh dsh plugin --profile web add github:<your-account>/dsh-image-preview
+```sh
+npx --yes -p @deepseek-ai/dsh dsh plugin --profile web add github:roryyu/dsh-image-preview
 ```
 
 ### Option 2: local source (recommended for development)
 
 From the DeepSeek Harness source root, adjust paths as needed:
 
-```powershell
-cd D:\deepseek-harness
-pnpm dsh plugin --profile web add ../code/dsh/dsh-image-preview
+```sh
+cd /path/to/deepseek-harness
+pnpm dsh plugin --profile web add /path/to/dsh-image-preview
 ```
 
 Restart `dsh web` (default http://127.0.0.1:3080) after installing. The
@@ -55,7 +55,7 @@ automatically; no manual `cordis.patch.yml` edits are needed.
 
 ### Uninstall
 
-```powershell
+```sh
 pnpm dsh plugin --profile web remove dsh-image-preview
 ```
 
@@ -104,7 +104,7 @@ blocks (or aliyun-style attachment markers) renders.
 
 ## Development
 
-```powershell
+```sh
 npm install
 npm test
 ```

@@ -26,22 +26,22 @@
 
 ### 安装前准备
 
-- 安装 [Node.js](https://nodejs.org/)。DSH 当前支持 Node.js 22.19.x 或 24 及以上版本。
+- 安装 [Node.js](https://nodejs.org/) 20 或更高版本（推荐 LTS 版本）。
 - 安装 [Git](https://git-scm.com/) 与 pnpm（`dsh plugin` 会在 profile 目录中调用 pnpm）。
 
-### 方式一：从 GitHub 安装（发布后）
+### 方式一：从 GitHub 安装
 
-```powershell
-npx --yes -p @deepseek-ai/dsh dsh plugin --profile web add github:<your-account>/dsh-image-preview
+```sh
+npx --yes -p @deepseek-ai/dsh dsh plugin --profile web add github:roryyu/dsh-image-preview
 ```
 
 ### 方式二：本地源码安装（开发者推荐）
 
 从 DeepSeek Harness 源码根目录执行，路径按实际情况调整：
 
-```powershell
-cd D:\deepseek-harness
-pnpm dsh plugin --profile web add ../code/dsh/dsh-image-preview
+```sh
+cd /path/to/deepseek-harness
+pnpm dsh plugin --profile web add /path/to/dsh-image-preview
 ```
 
 安装完成后重启 `dsh web`（默认 http://127.0.0.1:3080）即可生效。
@@ -50,7 +50,7 @@ pnpm dsh plugin --profile web add ../code/dsh/dsh-image-preview
 
 ### 卸载
 
-```powershell
+```sh
 pnpm dsh plugin --profile web remove dsh-image-preview
 ```
 
@@ -97,7 +97,7 @@ const PREVIEW_TOOL_KEYS = [
 
 ## 开发
 
-```powershell
+```sh
 npm install
 npm test
 ```
